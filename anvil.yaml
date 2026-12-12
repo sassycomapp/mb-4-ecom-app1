@@ -1,4 +1,8 @@
 allow_embedding: false
+dependencies:
+- dep_id: dep_natphv933qyw
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
 name: mb-4-ecom-app1
 package_name: mb_4_ecom_app1
 runtime_options:
